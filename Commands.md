@@ -22,7 +22,7 @@ Usage:
 
 ## mc-setname Command
 
-The `/mc-setname` command allows you to link your Discord name with your Minecraft name and add your Minecraft name to the whitelist of the Minecraft server. This command can only be executed if you have the role specified as the key role for whitelisting. When prompted, enter your Minecraft name to complete the process. This command ensures that only users with the designated role can add their Minecraft name to the whitelist.
+The `/mc-setname` command allows you to link your Discord name with your Minecraft name and add your Minecraft name to the whitelist of the Minecraft server. This command can only be executed if you have the role specified as the key role for whitelisting. When prompted, enter your Minecraft name to complete the process. This command ensures that only users with the designated role can add their Minecraft name to the whitelist. You can also use this command if you changed your Minecraft username. Just simple type it in again and enter your new username. After that the old username gets kicked and the new user is added to the whitelist
 
 Usage:
 ```
